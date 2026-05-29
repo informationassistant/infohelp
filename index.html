@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ИнфоПомощник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme"> 
+    <header class="welcome-header">
+    <h1>Добро пожаловать в <span>ИнфоПомощник</span></h1>
+    <p>Выберите нужный раздел ниже</p>
+</header>
+    <button id="theme-toggle" class="theme-btn">🌓</button>
+
+    <div class="container">
+       <div class="grade-selector">
+    <div class="grade-row">
+        <button class="grade-btn" onclick="filterByClass(5)">5 класс</button>
+        <button class="grade-btn" onclick="filterByClass(6)">6 класс</button>
+        <button class="grade-btn" onclick="filterByClass(7)">7 класс</button>
+        <button class="grade-btn" onclick="filterByClass(8)">8 класс</button>
+    </div>
+    <div class="grade-row">
+        <button class="grade-btn" onclick="filterByClass(9)">9 класс</button>
+        <button class="grade-btn" onclick="filterByClass(10)">10 класс</button>
+        <button class="grade-btn" onclick="filterByClass(11)">11 класс</button>
+    </div>
+</div>
+       
+        <div id="terms-grid" class="terms-grid">
+           
+        </div>
+    </div>
+
+    
+    <div id="modal" class="modal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <h2 id="modal-title"></h2>
+            <p id="modal-description"></p>
+            <button class="close-btn" onclick="closeModal()">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
